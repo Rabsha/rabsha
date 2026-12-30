@@ -7,7 +7,7 @@
 
 - 🔭 I’m currently working on [Click Alt Global](https://clickalt.com/)
 
-- 🌱 I’m currently learning **React js**
+- 🌱 I’m currently learning **Python**
 
 - 👯 I’m looking to collaborate on **Website or Software Projects**
 
